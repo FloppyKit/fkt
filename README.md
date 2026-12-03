@@ -81,25 +81,13 @@ No external libraries required. `libsecp256k1` is built statically from source.
 
 ### Quick Start (Linux)
 
-```bash
-git clone https://github.com/FloppyKit/fkt.git
-cd fkt/cli
-make
-./fktsigner --help
-```
-
-On Debian/Ubuntu:
-```bash
-sudo apt update
-sudo apt install build-essential git
-```
-
-Then clone with submodules:
+On Debian/Ubuntu: `sudo apt update && sudo apt install build-essential git`
 
 ```bash
 git clone --recurse-submodules https://github.com/FloppyKit/fkt.git
 cd fkt/cli
 make
+./fktsigner --help
 ```
 
 

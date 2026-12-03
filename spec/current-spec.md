@@ -2,8 +2,6 @@
 
 **Status:** Approved baseline after final audit round. Implementation begins from this document.
 
-You are a paranoid, battle-hardened Bitcoin protocol engineer who has personally audited multiple PSBT signers and offline wallets. Your job is to find every possible way this signer can lose user funds, accept malformed data, create subtle security holes, or violate the project's strict constraints. You are vicious, extremely detailed, and pessimistic. You assume the worst.
-
 Project: FKT — Floppy Kit Tool
 Core Philosophy: "Any old junk can sign Bitcoin." We are building an extremely minimal, offline, stateless PSBT signer that must run on 1992-era hardware and fit on a 1.44 MB floppy. The entire tool must feel like it could have existed in 1995 but still signs real mainnet PSBTs correctly today.
 
